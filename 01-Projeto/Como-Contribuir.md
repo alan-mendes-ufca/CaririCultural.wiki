@@ -5,8 +5,26 @@
 1. **Escolha uma issue** da milestone atual no [Roadmap](Roadmap) e atribua-a a você.
 2. **Crie uma branch** a partir de `main`: `feat/<numero>-descricao-curta` (ex.: `feat/12-busca-locais`) ou `fix/…`, `docs/…`, `chore/…`.
 3. **Faça commits pequenos** seguindo [Conventional Commits](https://www.conventionalcommits.org/pt-br/): `feat: adiciona filtro por cidade`, `fix: corrige status aberto/fechado em feriados`, `docs(wiki): atualiza RNF-POR-004`.
-4. **Abra um Pull Request** citando a issue (`Closes #12`), com descrição do que mudou e evidências (prints, testes).
+4. **Abra um Pull Request** citando a issue (`Closes #12`) e preencha o [template de pull request](#template-de-pull-request).
 5. **Revisão**: pelo menos uma aprovação da equipe e CI verde antes do merge.
+
+## Template de pull request
+
+Todo PR é aberto com o template [`.github/pull_request_template.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/.github/pull_request_template.md). **Antes de fechar uma issue**, a descrição do PR precisa responder três itens:
+
+| Seção | O que escrever |
+| --- | --- |
+| **Decisão principal** | O que foi escolhido, a **alternativa descartada** e o critério que decidiu entre as duas. |
+| **Modos de falha testados** | Como a mudança pode quebrar e como você verificou que não quebra (falha, como testou, resultado). |
+| **Fora de escopo, de propósito** | O que ficou de fora por decisão e onde será tratado (outra issue, milestone futura ou "não será feito"). |
+
+> [!IMPORTANT]
+> As respostas são do **autor do PR, com as próprias palavras**. Este é um projeto acadêmico: além de entregar valor ao usuário, ele existe para quem desenvolve aprender a construir software de forma pensada. Um agente de IA pode ajudar a levantar alternativas, riscos e perguntas, mas **não escreve essas seções** nem toma a decisão. Essa regra também está no [`CLAUDE.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/CLAUDE.md) do repositório, lido pelos agentes.
+
+Dicas:
+- Se não houve alternativa real, diga por que a escolha era óbvia; isso também é uma decisão.
+- Modos de falha incluem entradas inválidas, falta de conexão, permissões negadas, dados vazios e acessibilidade (TalkBack, fonte ampliada).
+- "Fora de escopo" evita que o revisor espere algo que não foi feito e alimenta as próximas issues.
 
 ## Labels
 

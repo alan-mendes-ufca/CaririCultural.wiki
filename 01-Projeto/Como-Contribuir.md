@@ -25,7 +25,7 @@
 Toda a documentação do projeto fica **somente nesta wiki**; o repositório guarda apenas o código. Há duas formas de editar:
 
 - **Pela interface**: botão **Edit** no topo de cada página, ou **New Page** para criar uma página.
-- **Via Git** (edições grandes, imagens e PDFs): clone `https://github.com/alan-mendes-ufca/CaririCultural-wiki.wiki.git`, edite e faça push. As páginas ficam organizadas em pastas por área (`01-Projeto/`, `02-Pesquisa/`, `03-Requisitos/`, …).
+- **Via Git** (edições grandes, imagens e PDFs): clone `https://github.com/alan-mendes-ufca/CaririCultural.wiki.git`, edite e faça push. As páginas ficam organizadas em pastas por área (`01-Projeto/`, `02-Pesquisa/`, `03-Requisitos/`, …).
 
 Convenções:
 - O nome do arquivo é o nome da página (`Requisitos-Funcionais.md` → página *Requisitos Funcionais*). Nomes devem ser únicos, independentemente da pasta.

@@ -4,7 +4,7 @@
 - [Visão do Aplicativo](Aplicativo-Android)
 - [Roadmap e Milestones](Roadmap)
 - [Como Contribuir](Como-Contribuir)
-- [Issues](https://github.com/alan-mendes-ufca/CaririCultural-wiki/issues) · [Milestones](https://github.com/alan-mendes-ufca/CaririCultural-wiki/milestones)
+- [Issues](https://github.com/alan-mendes-ufca/CaririCultural/issues) · [Milestones](https://github.com/alan-mendes-ufca/CaririCultural/milestones)
 
 **Pesquisa com Usuários**
 - [Modelo Onion (PDF)](assets/figma/orion-model-cariri-cultural.pdf)

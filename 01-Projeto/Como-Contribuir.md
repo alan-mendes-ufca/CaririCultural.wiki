@@ -10,21 +10,23 @@
 
 ## Template de pull request
 
-Todo PR é aberto com o template [`.github/pull_request_template.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/.github/pull_request_template.md). **Antes de fechar uma issue**, a descrição do PR precisa responder três itens:
+Todo PR é aberto com o template [`.github/pull_request_template.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/.github/pull_request_template.md). **Antes de fechar uma issue**, responda três perguntas, em uma ou duas frases cada:
 
-| Seção | O que escrever |
-| --- | --- |
-| **Decisão principal** | O que foi escolhido, a **alternativa descartada** e o critério que decidiu entre as duas. |
-| **Modos de falha testados** | Como a mudança pode quebrar e como você verificou que não quebra (falha, como testou, resultado). |
-| **Fora de escopo, de propósito** | O que ficou de fora por decisão e onde será tratado (outra issue, milestone futura ou "não será feito"). |
+1. **Como funciona?**
+2. **Por que assim e não de outra forma?**
+3. **O que acontece quando falha?**
+
+Por que essa redação:
+- A pergunta 2 traz "e não de outra forma" de propósito: ela obriga a nomear uma **alternativa descartada**. Sem isso, o "por quê" vira justificativa vazia.
+- A pergunta 3 testa se você conhece os **limites da solução**, e não só o caminho feliz.
+
+Exemplo (armazenamento do token, issue #48):
+1. **Como:** o token é salvo após o login e lido pelo Repository em cada requisição.
+2. **Por que assim:** DataStore com criptografia via Keystore, em vez de SharedPreferences em texto puro, porque é um token de administrador.
+3. **Quando falha:** se o token expirar, a API devolve 401, o Repository limpa o token e a navegação volta ao login.
 
 > [!IMPORTANT]
-> As respostas são do **autor do PR, com as próprias palavras**. Este é um projeto acadêmico: além de entregar valor ao usuário, ele existe para quem desenvolve aprender a construir software de forma pensada. Um agente de IA pode ajudar a levantar alternativas, riscos e perguntas, mas **não escreve essas seções** nem toma a decisão. Essa regra também está no [`CLAUDE.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/CLAUDE.md) do repositório, lido pelos agentes.
-
-Dicas:
-- Se não houve alternativa real, diga por que a escolha era óbvia; isso também é uma decisão.
-- Modos de falha incluem entradas inválidas, falta de conexão, permissões negadas, dados vazios e acessibilidade (TalkBack, fonte ampliada).
-- "Fora de escopo" evita que o revisor espere algo que não foi feito e alimenta as próximas issues.
+> As respostas são do **autor do PR, com as próprias palavras**. Se uma resposta exigir abrir a IA, essa é a lacuna de estudo daquela fatia. Agentes de IA não respondem essas perguntas; a regra está no [`CLAUDE.md`](https://github.com/alan-mendes-ufca/CaririCultural/blob/main/CLAUDE.md) do repositório.
 
 ## Labels
 
